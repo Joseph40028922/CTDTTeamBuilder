@@ -1,0 +1,25 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "name": "Tsubasa Ozora",
+      "position": "OMF",
+      "power": 25000,
+      "nationality": "Japan"
+    },
+    {
+      "id": "2",
+      "name": "Kojiro Hyuga",
+      "position": "FW",
+      "power": 24500,
+      "nationality": "Japan"
+    },
+    {
+      "id": "3",
+      "name": "Genzo Wakabayashi",
+      "position": "GK",
+      "power": 26000,
+      "nationality": "Japan"
+    }
+  ]
+}
